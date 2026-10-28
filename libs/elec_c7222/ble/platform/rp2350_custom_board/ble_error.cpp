@@ -107,8 +107,8 @@ constexpr BleErrorMapEntry kBleErrorMap[] = {
 	 L2CAP_COMMAND_REJECT_REASON_SIGNALING_MTU_EXCEEDED},
 	{BleError::kL2capCommandRejectReasonInvalidCidInRequest,
 	 L2CAP_COMMAND_REJECT_REASON_INVALID_CID_IN_REQUEST},
-	{BleError::kL2capConnectionResponseResultSuccessful,
-	 L2CAP_CONNECTION_RESPONSE_RESULT_SUCCESSFUL},
+	// Successful L2CAP connections use the common status code in current BTstack.
+	{BleError::kL2capConnectionResponseResultSuccessful, ERROR_CODE_SUCCESS},
 	{BleError::kL2capConnectionResponseResultPending, L2CAP_CONNECTION_RESPONSE_RESULT_PENDING},
 	{BleError::kL2capConnectionResponseResultRefusedPsm,
 	 L2CAP_CONNECTION_RESPONSE_RESULT_REFUSED_PSM},
